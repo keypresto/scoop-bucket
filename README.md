@@ -9,4 +9,4 @@ scoop install keypresto/keypresto
 
 Open KeyPresto from **Start**. To update, quit KeyPresto from the tray, then run `scoop update keypresto`.
 
-For more information, see the [KeyPresto installation guide](https://docs.keypresto.com/getting-started/install/).
+For more information, see the [KeyPresto installation guide](https://docs.keypresto.com/getting-started/install#scoop).
